@@ -1,0 +1,11 @@
+ticket_id,ticket_text,complexity,privacy_level,expected_summary,expected_action
+T001,My order has not arrived yet.,Simple,Low,Customer reports a delayed order,Check order delivery status
+T002,I received the wrong colour of shoes and want an exchange.,Moderate,Low,Customer received the wrong shoe colour and requests an exchange,Start exchange process
+T003,My payment was deducted twice but I received only one confirmation.,Moderate,Medium,Customer reports a possible duplicate payment,Verify payment transactions
+T004,I cannot log in after resetting my password.,Simple,Medium,Customer cannot access account after password reset,Guide through account recovery
+T005,My product arrived damaged and the replacement I received is also damaged.,Complex,Medium,Customer reports two damaged deliveries,Escalate for quality review
+T006,I want to cancel my order because the delivery date has changed.,Simple,Low,Customer requests cancellation due to a delivery delay,Check cancellation eligibility
+T007,I was charged a delivery fee even though my membership includes free delivery.,Moderate,Medium,Customer disputes a delivery fee despite membership benefits,Verify membership and refund eligibility
+T008,Please update my account because my registered phone number is incorrect.,Moderate,High,Customer requests a change to account contact information,Use secure account verification
+T009,My refund has not arrived after the return was approved three weeks ago.,Moderate,Medium,Customer reports a delayed approved refund,Check refund processing status
+T010,My account shows an order I did not place and I am concerned about account security.,Complex,High,Customer reports an unrecognized order and possible account compromise,Escalate to account security team

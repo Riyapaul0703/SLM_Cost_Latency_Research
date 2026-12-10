@@ -1,0 +1,6 @@
+model,ticket,run,latency_seconds
+llama3.2,My order has not arrived yet.,1,11.050952600082383
+llama3.2,My order has not arrived yet.,2,1.8327278000069782
+llama3.2,My order has not arrived yet.,3,1.5309589999960735
+llama3.2,My order has not arrived yet.,4,2.0110163000645116
+llama3.2,My order has not arrived yet.,5,1.5529971000505611
